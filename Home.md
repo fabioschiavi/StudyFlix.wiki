@@ -6,13 +6,13 @@
 R: Aplicativo focado no reforço do ensino e educação para cidadãos com dificuldade ao acesso à educação.
 
 ### 2.	Justifique a escolha do projeto
-R: Esse projeto foi escolhido pensando na inclusão de pessoas as quais tem dificuldades para acesso à educação, por questões de saúde, financeira e mobilidade e cultural. Nós sentimos empatia com pessoas que se encontram em situações de desconhecimento de funções básico como matemática, português e história, e por isso nos comprometemos a auxiliar e ajudar pessoas que estão em situação de desconhecimento, por isso vamos desenvolver uma plataforma de reforço de educação. 
-   Obtivemos este pensamento a partir de projetos que usam de seus artifícios para educar e ajudar pessoas em situações delicadas a ter capacidade de ter conhecimento, um dos projetos que nos influenciou a ter essa iniciativa foi o Instituto Escola Brasil (Santander) e também temos mais outros projetos que nos inspiramos como o Duolingo.
-
+R: Esse projeto foi escolhido pensando na inclusão de pessoas as quais tem dificuldades, como diz a reportagem abaixo:
+  _ “Estudantes de todo o país enfrentam dificuldades para chegar até a escola. No Nordeste, um caminhão pau-de-arara foi transformado em condução escolar, arriscando a vida de alunos em estradas de terra esburacadas. No Centro-Oeste, crianças esperam pelo ônibus de madrugada. E, no Sul, adolescentes do Ensino Médio caminham horas para assistir as aulas noturnas.”_
+   Com isto observa-se um déficit na educação nacional, então por isso surge a ideia de desenvolver uma plataforma semelhante ao Duolingo com sistema de recompensa e TikTok com vídeos rápidos, mas com o diferencial de conter conteúdo de todas as matérias do Fundamental I até o Ensino Médio.
 ### 3. Pesquisa de reuso: apresente o estudo de produtos de software, que já estão disponíveis no mercado e que poderiam ser usados como referência para o desenvolvimento do seu produto de software.
 	
 R: Projeto Escola Brasil (Santander)](https://www.santander.com.br/document/gsb/Apresentacao_PEB_2010_para_as_escolas.pdf), [Descomplica](https://descomplica.com.br/vestibulares/enem/?&utm_source=google&utm_medium=cpc&utm_campaign=psq-sb_uee_performance_gwt-paid-media_meio_conversao_ongoing_venda_exata_marktech&utm_term=descomplica&utm_content=institucional_exata&gad_source=1&gclid=EAIaIQobChMIjK7RxYnAhAMVt1hIAB0YNA7ZEAAYASAAEgI3XPD_BwE), TikTok e Duolingo. 
-Reiterando nosso aplicativo funcionará com sistema de vídeos curtos que o aluno deverá assistir e se assistir irá conseguir medalhas do aplicativo que posteriormente poderá trocar por produtos (gamificação).
+Reiterando nosso aplicativo funcionará com sistema de vídeos curtos, tal como TikTok, que o aluno deverá assistir e se assistir irá conseguir medalhas do aplicativo que posteriormente poderá trocar por produtos, assim como o Duolingo (gamificação).
 Pensando nisso utilizaremos um método de reuso de objetos e funções afim de reaproveitar funções já pré-realizadas e maximizar nosso tempo com a finalização deste projeto, integrado a isso como técnica de reuso, padrões de projeto e padrões de arquitetura com a intenção de separar bem cada funcionalidade do nosso projeto.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
