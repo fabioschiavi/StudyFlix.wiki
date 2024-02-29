@@ -7,7 +7,9 @@ R: Aplicativo focado no reforço do ensino e educação para cidadãos com dific
 
 ### 2.	Justifique a escolha do projeto
 R: Esse projeto foi escolhido pensando na inclusão de pessoas as quais tem dificuldades, como diz a reportagem abaixo:
+
   _ “Estudantes de todo o país enfrentam dificuldades para chegar até a escola. No Nordeste, um caminhão pau-de-arara foi transformado em condução escolar, arriscando a vida de alunos em estradas de terra esburacadas. No Centro-Oeste, crianças esperam pelo ônibus de madrugada. E, no Sul, adolescentes do Ensino Médio caminham horas para assistir as aulas noturnas.”_
+
    Com isto observa-se um déficit na educação nacional, então por isso surge a ideia de desenvolver uma plataforma semelhante ao Duolingo com sistema de recompensa e TikTok com vídeos rápidos, mas com o diferencial de conter conteúdo de todas as matérias do Fundamental I até o Ensino Médio.
 ### 3. Pesquisa de reuso: apresente o estudo de produtos de software, que já estão disponíveis no mercado e que poderiam ser usados como referência para o desenvolvimento do seu produto de software.
 	
