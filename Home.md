@@ -13,7 +13,8 @@ R: Esse projeto foi escolhido pensando na inclusão de pessoas as quais tem difi
 	
 R: Projeto Escola Brasil (Santander)](https://www.santander.com.br/document/gsb/Apresentacao_PEB_2010_para_as_escolas.pdf), [Descomplica](https://descomplica.com.br/vestibulares/enem/?&utm_source=google&utm_medium=cpc&utm_campaign=psq-sb_uee_performance_gwt-paid-media_meio_conversao_ongoing_venda_exata_marktech&utm_term=descomplica&utm_content=institucional_exata&gad_source=1&gclid=EAIaIQobChMIjK7RxYnAhAMVt1hIAB0YNA7ZEAAYASAAEgI3XPD_BwE), TikTok e Duolingo. 
 Reiterando nosso aplicativo funcionará com sistema de vídeos curtos que o aluno deverá assistir e se assistir irá conseguir medalhas do aplicativo que posteriormente poderá trocar por produtos (gamificação).
-Pensando nisso utilizaremos um método de reuso de objetos e funções afim de reaproveitar funções já pré-realizadas e maximizar nosso tempo com a finalização deste projeto, integrado a isso como técnica de reuso, padrões de projeto e padrões de arquitetura com a intenção de separar bem cada funcionalidade do nosso projeto
+Pensando nisso utilizaremos um método de reuso de objetos e funções afim de reaproveitar funções já pré-realizadas e maximizar nosso tempo com a finalização deste projeto, integrado a isso como técnica de reuso, padrões de projeto e padrões de arquitetura com a intenção de separar bem cada funcionalidade do nosso projeto.
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Viabilidade financeira:
