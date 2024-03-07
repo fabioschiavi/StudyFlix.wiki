@@ -18,7 +18,9 @@ Reiterando nosso aplicativo funcionará com sistema de vídeos curtos, tal como 
 Pensando nisso utilizaremos um método de reuso de objetos e funções afim de reaproveitar funções já pré-realizadas em TypeScript, utilizando o Visual Studio Code como IDE, integrado a isso como técnica de reuso, padrões de projeto e padrões de arquitetura como o MVC, com a intenção de separar bem cada funcionalidade do nosso projeto.
 
 ### Entrega 2
-
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/DiagramaAsIs.png?raw=true" alt="uc002"/>
+</div>
 
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
