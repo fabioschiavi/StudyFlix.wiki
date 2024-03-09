@@ -47,5 +47,5 @@ Pensando nisso utilizaremos um método de reuso de objetos e funções afim de r
 ## Canvas
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/Canvas.png?raw=true" alt="uc002"/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Canvas.png.png?raw=true" alt="uc002"/>
 </div>
