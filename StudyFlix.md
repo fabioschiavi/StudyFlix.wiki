@@ -29,8 +29,4 @@
 
     - Como todos e quaisquer serviços virtuais, corremos riscos de ataques cibernéticos como, ataque DDOs, hacking, indisponibilidade de servidor, tecnologia obsoleta. 
 
-## Canvas
 
-<div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Canvas.png?raw=true" alt="uc002"/>
-</div>
