@@ -23,11 +23,11 @@ Pensando nisso utilizaremos um método de reuso de objetos e funções afim de r
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/DiagramaAsIs.png?raw=true" alt="uc002"/>
 </div>
-
-
+<br>
+<br>
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
-
-
+<br>
+<br>
 ### Viabilidade financeira:
     - O projeto é realizado em paralelo com o Governo Federal do Brasil, pois nossa ideia foi atribuída pelo mesmo, como uma revolução educacional. Esta ideia foi aceita por conta do problema estrutural da educação do Brasil, como foi representado nessa [reportagem](https://g1.globo.com/Noticias/Brasil/0,,MUL20063-5598,00-PARA+MUITOS+ALUNOS+CHEGAR+A+ESCOLA+E+UM+DESAFIO.html):
 
