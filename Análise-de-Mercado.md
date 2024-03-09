@@ -1,7 +1,7 @@
-### Viabilidade financeira
+### Viabilidade financeira:
     - O projeto é realizado em paralelo com o Governo Federal do Brasil, pois nossa ideia foi atribuída pelo mesmo, como uma revolução educacional. Esta ideia foi aceita por conta do problema estrutural da educação do Brasil, como foi representado nessa [reportagem](https://g1.globo.com/Noticias/Brasil/0,,MUL20063-5598,00-PARA+MUITOS+ALUNOS+CHEGAR+A+ESCOLA+E+UM+DESAFIO.html):
 
-       - “Estudantes de todo o país enfrentam dificuldades para chegar até a escola. No Nordeste, um caminhão pau-de-arara foi transformado em condução escolar, arriscando a vida de alunos em estradas de terra esburacadas. No Centro-Oeste, crianças esperam pelo ônibus de madrugada. E, no Sul, adolescentes do Ensino Médio caminham horas para assistir as aulas noturnas.”
+    - “Estudantes de todo o país enfrentam dificuldades para chegar até a escola. No Nordeste, um caminhão pau-de-arara foi transformado em condução escolar, arriscando a vida de alunos em estradas de terra esburacadas. No Centro-Oeste, crianças esperam pelo ônibus de madrugada. E, no Sul, adolescentes do Ensino Médio caminham horas para assistir as aulas noturnas.”
       E com isso o governo se mobilizou a ceder suas verbas assumindo 50% do nosso projeto.
 
     - Além do incentivo principal do Governo brasileiro temos conosco patrocinadores de grande importância e relevância, estes são, Santander, Nestlé e SENAI. Essas organizações tem bastante influência nas métricas ESG, inclusive nas sociais. Este grupo assume 50% como um todo de patrocínio financeiro do nosso projeto.
