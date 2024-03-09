@@ -24,7 +24,6 @@ Pensando nisso utilizaremos um método de reuso de objetos e funções afim de r
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/DiagramaAsIs.png?raw=true" alt="uc002"/>
 </div>
 
-
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ### Viabilidade financeira:
@@ -44,3 +43,9 @@ Pensando nisso utilizaremos um método de reuso de objetos e funções afim de r
     - Estamos vulneráveis a vários tipos de riscos inclusive, riscos que não podemos prever ou evitar, sendo eles riscos ambientais, ou riscos RSAC.
 
     - Como todos e quaisquer serviços virtuais, corremos riscos de ataques cibernéticos como, ataque DDOs, hacking, indisponibilidade de servidor, tecnologia obsoleta. 
+
+##Canvas
+
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/Canvas.png?raw=true" alt="uc002"/>
+</div>
