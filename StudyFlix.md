@@ -1,4 +1,4 @@
-## StudyFlix
+
 
 ### João Pedro Firmino Brandão dos Santos R.A.: 22.121.031-3
 ### Arthur de Olim Perestrelo R.A.: 22.121.019-8
