@@ -10,6 +10,6 @@
 ### Fabio Schiavi Morpanini                         R.A.: 22.121.094-1
 
 ## Descrição
-Projeto criado com o intuito de reforçar e auxiliar na educação de pessoas que tem dificuldade no acesso educação.
+Bem-vindo à revolução da aprendizagem! Estamos emocionados em apresentar a você o StudyFlix, o seu novo parceiro de jornada educacional. Seja você um estudante ávido por conhecimento ou alguém simplesmente apaixonado por aprender, o StudyFlix está aqui para transformar sua experiência de aprendizado.
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
