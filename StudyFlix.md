@@ -1,5 +1,5 @@
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/Logotipo/StudyFlix.jfif?raw=true" alt="uc002"/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/Logotipo/StudyFlix.png?raw=true" alt="uc002"/>
 </div>
 
 <br>
