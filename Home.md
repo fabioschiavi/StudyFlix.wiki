@@ -4,6 +4,8 @@
 ### Arthur de Olim Perestrelo R.A.: 22.121.019-8
 ### Fabio Schiavi Morpanini R.A.: 22.121.094-1
 
+<br>
+<br>
 
 ### 1.	Defina área de domínio do seu projeto
 R: Aplicativo focado no reforço do ensino e educação para cidadãos com dificuldade ao acesso à educação.
