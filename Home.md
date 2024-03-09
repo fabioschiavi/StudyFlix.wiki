@@ -1,7 +1,5 @@
 ## StudyFlix
 
-### Entrega 1
-
 ### 1.	Defina área de domínio do seu projeto
 R: Aplicativo focado no reforço do ensino e educação para cidadãos com dificuldade ao acesso à educação.
 
@@ -17,7 +15,6 @@ R: Projeto Escola Brasil (Santander)](https://www.santander.com.br/document/gsb/
 Reiterando nosso aplicativo funcionará com sistema de vídeos curtos, tal como o TikTok, que o aluno deverá assistir e se assistir irá conseguir medalhas do aplicativo que posteriormente poderá trocar por produtos, assim como o Duolingo (gamificação).
 Pensando nisso utilizaremos um método de reuso de objetos e funções afim de reaproveitar funções já pré-realizadas em TypeScript, utilizando o Visual Studio Code como IDE, integrado a isso como técnica de reuso, padrões de projeto e padrões de arquitetura como o MVC, com a intenção de separar bem cada funcionalidade do nosso projeto.
 
-### Entrega 2
 ## Modelo de processos As Is
 
 <div style="allign:center;">
