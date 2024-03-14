@@ -11,7 +11,7 @@ A latência do sistema deve ser mínima para garantir que as respostas às inter
 
 Os dados dos usuários, incluindo informações de login e progresso no aplicativo, devem ser protegidos com criptografia robusta.
 Mecanismos de autenticação segura, como autenticação de dois fatores, devem ser implementados para proteger as contas dos usuários.
-Deve haver políticas claras de privacidade e conformidade com regulamentações de proteção de dados, como GDPR (Regulamento Geral sobre a Proteção de Dados).
+Deve haver políticas claras de privacidade e conformidade com regulamentações de proteção de dados, como LGPD (Lei Geral de Proteção de Dados).
 
 ### Escalabilidade ♾:
 
