@@ -2,10 +2,10 @@
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/DiagramaCasoUso.png?raw=true" alt="uc002"/>
 </div>
 
-### UCO 01 - Cadastrar Conta Professor
+### UC01 - Cadastrar Conta Professor
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | UCO 01 |
+| Identificador | UC01 |
 | Atores | Professor |
 | Sumário | O Professor pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
 | Complexidade | Média |
@@ -25,10 +25,10 @@
 
 
 
-### UCO 02 - UPAR VÍDEO
+### UC02 - UPAR VÍDEO
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | UCO 02 |
+| Identificador | UC02 |
 | Atores | Professor|
 | Sumário | o professor irá upar vídeo. |
 | Complexidade | Média |
@@ -37,10 +37,16 @@
 | Ponto de inclusão | Não Há |
 | Ponto de extensão | UCO 01 |
 
-### UC 03 - Cadastrar Conta Aluno
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 - Ator clica em realizar upload| 2 - Sistema apresenta ao ator opção para realizar um upload de vídeo. |
+| 3 - Ator informa os dados necessários e carrega o vídeo.| 4 - Sistema analisa validade dos dados|
+|  | 5 - Sistema libera o vídeo |
+
+### UC03 - Cadastrar Conta Aluno
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | UCO 03 |
+| Identificador | UC03 |
 | Atores | Aluno|
 | Sumário | O Aluno pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
 | Complexidade | Baixa |
@@ -58,7 +64,7 @@
 
 
 
-### UC 04 - Resgatar GiftCard
+### UC04 - Resgatar GiftCard
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC04 |
