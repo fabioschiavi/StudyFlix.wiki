@@ -33,12 +33,12 @@ Recursos como legendas para vídeos e opções de controle de reprodução por v
 O aplicativo deve ter um tempo de atividade elevado e estar disponível para os usuários em todo o mundo, com o mínimo possível de interrupções programadas.
 Mecanismos de backup e recuperação de dados devem ser implementados para garantir a disponibilidade contínua do conteúdo educacional e do progresso do usuário.
 
-### Facilidade de uso e Intuitividade 🧩:
+### Intuitividade 🧩:
 
 A interface do usuário deve ser intuitiva e fácil de usar, mesmo para usuários novatos.
 As instruções e tutoriais devem ser claros e facilmente acessíveis para ajudar os usuários a entenderem como utilizar os recursos de gamificação do aplicativo.
 
-### Personalização e Adaptabilidade ✏:
+### Personalização ✏:
 
 O aplicativo deve permitir que os usuários personalizem suas experiências de aprendizado e gamificação, adaptando o conteúdo e os desafios de acordo com suas preferências e níveis de habilidade.
 Recursos de recomendação inteligente devem ser implementados para sugerir vídeos educacionais e atividades de gamificação relevantes com base no histórico de uso e nas preferências do usuário.
