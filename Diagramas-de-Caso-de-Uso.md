@@ -29,7 +29,7 @@
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UCO 02 |
-| Atores | Cliente |
+| Atores | Professor|
 | Sumário | o professor irá upar vídeo. |
 | Complexidade | Média |
 | Pré-condição | Sistema deve ter serviços registrados na base. |
@@ -40,8 +40,8 @@
 ### UC 03 - Cadastrar Conta Aluno
 | | Caso de Uso |
 | ------------- | ------------- |
-| Identificador | UCO 01 |
-| Atores | Cliente |
+| Identificador | UCO 03 |
+| Atores | Aluno|
 | Sumário | O Aluno pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
 | Complexidade | Baixa |
 | Pré-condição | Sistema deve conter página de cadastro com campos de identificação. |
@@ -72,5 +72,5 @@
 
 | ATOR | SISTEMA |
 | -------------- | ----------- |
-| 1 - Ator clica em realizar Upload | 2 - Sistema apresenta ao Ator o formulário para realizar um Upload de vídeo. |
-| 3 - Ator preenche o formulário com as informações e dados do vídeo.| 4 - Sistema analisa e realiza a devolutiva do upload.|
+| 1 - Ator clica em resgatar giftCard | 2 - Sistema apresenta ao Ator o código para realizar o resgate. |
+| 3 - Ator salva o código.| |
