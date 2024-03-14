@@ -45,7 +45,7 @@
 | ------------- | ------------- |
 | Identificador | UCO 02 |
 | Atores | Cliente |
-| Sumário | Cliente contrata um serviço por meio da utilização de filtros, efetuando um pagamento final para sua realização. |
+| Sumário | o professor irá upar vídeo. |
 | Complexidade | Média |
 | Pré-condição | Sistema deve ter serviços registrados na base. |
 | Pós-condição | Serviço deve ser agendado com sucesso, aguardando realização. |
