@@ -67,7 +67,7 @@
 **Dados de saída: Caso o e-mail e senha dos usuários estiverem corretos ou incorretos será exibida uma mensagem especifica com cada _status_.**
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/To_Be_Upar.png?raw=true" alt="uc002"/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Upar_to_be.png?raw=true" alt="uc002"/>
 </div>
 
 **Nome da tarefa: Enviar vídeo**
