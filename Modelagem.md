@@ -144,7 +144,11 @@
 
 <br>
 
-**###UC01 - Cadastrar Conta Professor **
+### Casos de Uso
+
+<br>
+
+**UC01 - Cadastrar Conta Professor **
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC01 |
@@ -167,7 +171,7 @@
 
 
 
-**### UC02 - UPAR VÍDEO**
+**UC02 - UPAR VÍDEO**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC02 |
@@ -187,7 +191,7 @@
 
 <br>
 
-**### UC03 - Cadastrar Conta Aluno**
+**UC03 - Cadastrar Conta Aluno**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC03 |
@@ -208,7 +212,7 @@
 <br>
 
 
-**### UC04 - Resgatar GiftCard**
+**UC04 - Resgatar GiftCard**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC04 |
