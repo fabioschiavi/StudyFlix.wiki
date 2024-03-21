@@ -64,7 +64,7 @@
 
 ***
 
-**Dados de saída: Se caso for identificado e-mail ou senha errada será negado o acesso. Se caso for identificado e-mail ou senha correta será concedido o acesso.**
+**Dados de saída: Caso o e-mail e senha dos usuários estiverem corretos ou incorretos será exibida uma mensagem especifica com cada _status_.**
 
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/To_Be_Upar.png?raw=true" alt="uc002"/>
