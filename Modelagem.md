@@ -70,20 +70,73 @@
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/To_Be_Upar.png?raw=true" alt="uc002"/>
 </div>
 
-### Nome da tarefa: Upar vídeo
+**Nome da tarefa: Enviar vídeo**
 
 ***
 
-### Dados da entrada: Arquivo de vídeo
+**Dados da entrada: Arquivo de vídeo**
 
 ***
 
-### Sequência das atividades: O professor submeterá o vídeo na plataforma, o vídeo poderá ser recusado se:
-### Exceder o limite de tempo, houver uma errata de nome e descrição ou conteúdo incoerente.
+**Sequência das atividades: O professor submeterá o vídeo na plataforma, o vídeo caso esteja com alguma incoerência o professor receberá uma mensagem de erro ao enviar o vídeo, mas caso o envio esteja correto o professor receberá uma mensagem de vídeo postado.**
 
 ***
 
-### Dados de saída: Se caso o vídeo for recusado, será enviado uma mensagem de não aceitação e o motivo. Se caso o vídeo for aceito, será enviado uma mensagem de aceitação.
+**Dados de saída: Se caso o vídeo for recusado, será enviado uma mensagem de não aceitação e o motivo. Se caso o vídeo for aceito, será enviado uma mensagem de aceitação.**
+
+<br>
+<br>
+<br>
+
+**Nome da tarefa: Validar dados do vídeo**
+
+***
+
+**Dados da entrada: Dados do vídeo**
+
+***
+
+**Sequência das atividades: O sistema irá validar os dados inseridos pelo professor, o vídeo poderá ser recusado ou aceito**
+
+***
+
+**Dados de saída: Envio das mensagens de não aceitação ou envio do vídeo.**
+
+<br>
+<br>
+<br>
+
+**Nome da tarefa: Publicar vídeo**
+
+***
+
+**Dados da entrada: Arquivo do vídeo**
+
+***
+
+**Sequência das atividades: Após as devidas verificações o sistema irá publicar o vídeo.**
+
+***
+
+**Dados de saída: Envio da mensagem de sucesso ao publicar.**
+
+<br>
+<br>
+<br>
+
+**Nome da tarefa: Assistir vídeo publicado**
+
+***
+
+**Dados da entrada: Vídeo publicado**
+
+***
+
+**Sequência das atividades: O aluno poderá assistir o vídeo que fora disponibilizado.**
+
+***
+
+**Dados de saída: Aumento de visualização do vídeo.**
 
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/DiagramaCasoUso.png?raw=true" alt="uc002"/>
