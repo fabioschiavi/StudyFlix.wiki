@@ -30,7 +30,7 @@
 ***
 
 ### Sequência das atividades: O professor submeterá o vídeo na plataforma, o vídeo poderá ser recusado se:
-exceder o limite de tempo, houver uma errata de nome e descrição ou conteúdo incoerente.
+### exceder o limite de tempo, houver uma errata de nome e descrição ou conteúdo incoerente.
 
 ***
 
