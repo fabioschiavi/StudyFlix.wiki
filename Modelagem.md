@@ -142,6 +142,8 @@
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/DiagramaCasoUso.png?raw=true" alt="uc002"/>
 </div>
 
+<br>
+
 **###UC01 - Cadastrar Conta Professor **
 | | Caso de Uso |
 | ------------- | ------------- |
@@ -161,7 +163,7 @@
 |  | 5 - Sistema libera funções de serviço para o usuário. |
 
 
-
+<br>
 
 
 
@@ -183,6 +185,8 @@
 | 3 - Ator informa os dados necessários e carrega o vídeo.| 4 - Sistema analisa validade dos dados|
 |  | 5 - Sistema libera o vídeo |
 
+<br>
+
 **### UC03 - Cadastrar Conta Aluno**
 | | Caso de Uso |
 | ------------- | ------------- |
@@ -201,7 +205,7 @@
 | 3 - Ator informa os dados necessários no formulário apresentado e confirma.| 4 - Sistema analisa validade dos dados, criando a conta e mandando confirmação de e-mail para o ator|
 | | 5 - Sistema libera funções de contratação para o usuário. |
 
-
+<br>
 
 
 **### UC04 - Resgatar GiftCard**
