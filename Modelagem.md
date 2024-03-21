@@ -48,6 +48,24 @@
 
 **Dados de saída: Se caso for identificado e-mail ou senha errada será negado o acesso. Se caso for identificado e-mail ou senha correta será concedido o acesso.**
 
+<br>
+<br>
+<br>
+
+**Nome da tarefa: Validar dados de usuários**
+
+***
+
+**Dados da entrada: E-mail e senha**
+
+***
+
+**Sequência das atividades: O sistema irá verificar os dados dos usuários. Se caso os dados estiverem incorretos será exibida uma mensagem de que os dados estão incorretos, mas caso os dados estiverem corretos será exibida uma mensagem de que os dados estão corretos.**
+
+***
+
+**Dados de saída: Se caso for identificado e-mail ou senha errada será negado o acesso. Se caso for identificado e-mail ou senha correta será concedido o acesso.**
+
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/To_Be_Upar.png?raw=true" alt="uc002"/>
 </div>
