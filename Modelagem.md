@@ -138,6 +138,12 @@
 
 **Dados de saída: Aumento de visualização do vídeo.**
 
+<br>
+
+### Diagrama de Casos de Uso
+
+<br>
+
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/DiagramaCasoUso.png?raw=true" alt="uc002"/>
 </div>
