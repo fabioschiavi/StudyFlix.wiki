@@ -150,11 +150,11 @@
 
 <br>
 
-### Casos de Uso
+### Especificações de casos de uso
 
 <br>
 
-**UC01 - Cadastrar Conta Professor **
+**UC01 - Cadastrar Conta Professor**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC01 |
