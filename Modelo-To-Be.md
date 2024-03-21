@@ -3,6 +3,7 @@
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/To_Be_Login.png?raw=true" alt="uc002"/>
 </div>
+
 ### Nome da tarefa: Fazer Login
 
 ***
@@ -11,7 +12,7 @@
 
 ***
 
-### Sequência das atividades: O professor/aluno deverá colocar seus dados(e-mail e senha) para que seja efetuado o login. Se caso não houver uma conta cadastrada poderá realizar o cadastro no aplicativo
+### Sequência das atividades: O professor/aluno deverá colocar seus dados(e-mail e senha) para que seja efetuado o login. Se caso não houver uma conta cadastrada poderá realizar o cadastro no aplicativo.
 
 ***
 
