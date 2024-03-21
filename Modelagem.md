@@ -165,7 +165,7 @@
 
 
 
-### UC02 - UPAR VÍDEO
+**### UC02 - UPAR VÍDEO**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC02 |
@@ -183,7 +183,7 @@
 | 3 - Ator informa os dados necessários e carrega o vídeo.| 4 - Sistema analisa validade dos dados|
 |  | 5 - Sistema libera o vídeo |
 
-### UC03 - Cadastrar Conta Aluno
+**### UC03 - Cadastrar Conta Aluno**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC03 |
@@ -204,7 +204,7 @@
 
 
 
-### UC04 - Resgatar GiftCard
+**### UC04 - Resgatar GiftCard**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC04 |
