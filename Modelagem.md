@@ -142,7 +142,7 @@
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/DiagramaCasoUso.png?raw=true" alt="uc002"/>
 </div>
 
-### UC01 - Cadastrar Conta Professor
+**###UC01 - Cadastrar Conta Professor **
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC01 |
