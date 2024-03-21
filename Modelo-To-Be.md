@@ -1,7 +1,7 @@
 ## Modelo de processos To Be
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/To_Be_Login1.png?raw=true" alt="uc002"/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/To_Be_Login2.png?raw=true" alt="uc002"/>
 </div>
 
 ### Nome da tarefa: Fazer Login
