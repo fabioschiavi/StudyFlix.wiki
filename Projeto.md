@@ -1,3 +1,11 @@
+## Canvas
+
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Canvas.png?raw=true" alt="uc002"/>
+</div>
+
+<br>
+
 # Área de domínio 
 Aplicativo focado no reforço do ensino e educação para cidadãos com dificuldade ao acesso à educação.
 
