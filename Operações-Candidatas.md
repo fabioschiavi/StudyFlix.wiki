@@ -2,13 +2,13 @@
 <br>
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/SequenciaCliente.png?raw=true" alt="uc002"/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/ServicoCliente.png?raw=true" alt=""/>
 </div>
 
 <br>
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/SequenciaUpar.png?raw=true" alt="uc002"/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/ServicoUpar.png?raw=true" alt=""/>
 </div>
 
 <br>
