@@ -36,3 +36,10 @@
 | -------------- |
 | 1. Cadastrar Aluno|
 | 2. Validar Cadastro  |
+
+### Serviços candidatos
+<br>
+
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/ServicoCliente.png?raw=true" alt=""/>
+</div>
