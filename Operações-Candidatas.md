@@ -18,8 +18,8 @@
 
 |Cadastrar Conta Professor |
 | -------------- |
-| Cadastrar Professor|
-| Validar Cadastro  |
+| 1. Cadastrar Professor|
+| 2. Validar Cadastro  |
 
 
 |Upar Vídeo |
@@ -32,5 +32,5 @@
 
 |Cadastrar Conta Aluno|
 | -------------- |
-| Cadastrar Aluno|
-| Validar Cadastro  |
+| 1. Cadastrar Aluno|
+| 2. Validar Cadastro  |
