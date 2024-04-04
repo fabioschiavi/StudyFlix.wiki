@@ -212,21 +212,3 @@
 <br>
 
 
-**UC04 - Resgatar GiftCard**
-| | Caso de Uso |
-| ------------- | ------------- |
-| Identificador | UC04 |
-| Atores | Aluno |
-| Sumário | Aluno poderá resgatar GiftCard |
-| Complexidade | Baixa |
-| Pré-condição | Sistema deve conter página de resgate de GiftCards. |
-| Pós-condição | |
-| Ponto de inclusão | Não Há |
-| Ponto de extensão | Não há|
-
-| ATOR | SISTEMA |
-| -------------- | ----------- |
-| 1 - Ator clica em resgatar giftCard | 2 - Sistema apresenta ao Ator o código para realizar o resgate. |
-| 3 - Ator salva o código.| |
-
-
