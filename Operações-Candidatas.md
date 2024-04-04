@@ -24,7 +24,7 @@
 |Upar Vídeo |
 | -------------- |
 | Carregar vídeo  |
-| Editar vídeo  |
+
 
 <br>
 
