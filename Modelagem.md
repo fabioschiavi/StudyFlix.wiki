@@ -64,7 +64,7 @@
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Upar_to_be.png?raw=true" alt="uc002"/>
 </div>
 
-**Nome da tarefa: Enviar vídeo**
+**Nome da tarefa: Upar vídeo**
 
 ***
 
