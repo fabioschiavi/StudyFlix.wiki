@@ -19,11 +19,13 @@
 |Cadastrar Conta Professor |
 | -------------- |
 | Cadastrar Professor|
+| Validar Cadastro  |
 
 
 |Upar Vídeo |
 | -------------- |
-| Carregar vídeo  |
+| 1. Carregar vídeo  |
+| 2. Liberar vídeo  |
 
 
 <br>
@@ -31,3 +33,4 @@
 |Cadastrar Conta Aluno|
 | -------------- |
 | Cadastrar Aluno|
+| Validar Cadastro  |
