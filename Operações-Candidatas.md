@@ -16,6 +16,8 @@
 
 ### Operações candidatas no Caso de Uso
 
+<br> 
+
 |Cadastrar Conta Professor |
 | -------------- |
 | 1. Cadastrar Professor|
