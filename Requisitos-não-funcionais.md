@@ -4,7 +4,6 @@
 ### Desempenho 📈:
 
 O aplicativo deve ter tempos de carregamento rápidos para garantir uma experiência de usuário fluida.
-A reprodução de vídeo deve ser suave e sem interrupções, mesmo em conexões de internet de baixa velocidade.
 A latência do sistema deve ser mínima para garantir que as respostas às interações dos usuários sejam instantâneas.
 
 ### Segurança 🔐:
