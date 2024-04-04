@@ -1,7 +1,7 @@
 ### Operações candidatas no Caso de Uso
 
-|| UC01 - Cadastrar Conta Professor |
-| -------------- | ----------- |
+| UC01 - Cadastrar Conta Professor |
+| -------------- |
 | 1 - Ator clica em realizar cadastro |
 | 2 - Sistema apresenta ao ator opção para realizar um cadastro. |
 | 3 - Ator informa os dados necessários no formulário apresentado e confirma.|
