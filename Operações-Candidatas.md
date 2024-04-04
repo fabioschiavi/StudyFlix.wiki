@@ -1,5 +1,15 @@
 ### Operações candidatas To Be
+<br>
 
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/SequenciaCliente.png?raw=true" alt="uc002"/>
+</div>
+
+<br>
+
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/SequenciaUpar.png?raw=true" alt="uc002"/>
+</div>
 
 <br>
 <br>
