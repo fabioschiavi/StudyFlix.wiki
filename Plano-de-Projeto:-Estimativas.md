@@ -3,25 +3,44 @@
 
 ## Tabela Estimativas
 
+<br>
+<br>
+
+| UC-01          |             |
+| -------------- | ----------- |
+| Tipo de interação | (3) Humano - Professor|
+| Regras de negócio |  (2) R1: Logar  R2: Cadastro de nova conta |
+| Entidade |  (1) Professor|
+| Tipo de manipulação |  (2) Criar usuário|
+
+<br>
+<br>
+
+| UC-02          |             |
+| -------------- | ----------- |
+| Tipo de interação | (3) Humano - Professor|
+| Regras de negócio |  (2) R1: Preencher dados  R2: Carregar vídeo |
+| Entidade |  (1) Professor |
+| Tipo de manipulação |  (3) Atualizar |
+
+<br>
+<br>
+
+| UC-03          |             |
+| -------------- | ----------- |
+| Tipo de interação | (3) Humano - Aluno|
+| Regras de negócio |  (2) R1: Logar  R2: Cadastro de nova conta |
+| Entidade |  (1) Aluno |
+| Tipo de manipulação |  (2) Criar usuário|
+
+<br>
+<br>
+
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/Escopo/Captura%20de%20tela%202024-04-06%20121955.png?raw=true" alt="uc002"/>
 </div>
 
 <br>
-<br>
-
-Tipo de interação: 3 Humano - Professor
-Regras de negocio: 2 R1: Logar
-		     R2: Cadastro de nova conta
-Entidade: 1 Professor
-Tipo de manipulação: 2 Criar usuário
-
-| UC-01          |             |
-| -------------- | ----------- |
-| Tipo de interação | (3) Humano - Professor|
-| Prazo do Projeto |  (2) R1: Logar  R2: Cadastro de nova conta |
-| Custo do Projeto |  (1) Professor|
-| Tipo de manipulação |  (2) Criar usuário|
 
 ### Esforço Total:
 
