@@ -148,7 +148,7 @@
 
 <br>
 
-**UC01 - Cadastrar Conta Professor**
+**UC01 - Realizar cadastro/login Professor**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC01 |
@@ -171,7 +171,7 @@
 
 
 
-**UC02 - UPAR VÍDEO**
+**UC02 - Upar Vídeo**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC02 |
@@ -191,7 +191,7 @@
 
 <br>
 
-**UC03 - Cadastrar Conta Aluno**
+**UC03 - Realizar cadastro/login Aluno**
 | | Caso de Uso |
 | ------------- | ------------- |
 | Identificador | UC03 |
