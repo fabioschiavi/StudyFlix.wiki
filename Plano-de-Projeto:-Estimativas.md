@@ -16,7 +16,7 @@ Regras de negocio: 2 R1: Logar
 Entidade: 1 Professor
 Tipo de manipulação: 2 Criar usuário
 
-| UC-01          |             |
+| UC-01          |   
 | -------------- | ----------- |
 | Tipo de interação | 60 horas |
 | Prazo do Projeto |  4 semanas |
