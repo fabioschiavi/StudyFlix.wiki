@@ -19,7 +19,7 @@ Tipo de manipulação: 2 Criar usuário
 | UC-01          |             |
 | -------------- | ----------- |
 | Tipo de interação | (3) Humano - Professor|
-| Prazo do Projeto |  (2) R1: Logar  R2: Cadastro de nova contar |
+| Prazo do Projeto |  (2) R1: Logar  R2: Cadastro de nova conta |
 | Custo do Projeto |  (1) Professor|
 | Tipo de manipulação |  (2) Criar usuário|
 
