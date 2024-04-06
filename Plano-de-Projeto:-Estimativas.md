@@ -69,7 +69,7 @@ Custo total = 319,4 horas * $70,00/hora = $22.358,00.
 
 |                |             |
 | -------------- | ----------- |
-| Esforço Total | 396,2 horas |
-| Prazo do Projeto |  25 semanas |
-| Custo do Projeto |  R$27.734,00|
+| Esforço Total | 319,4 horas |
+| Prazo do Projeto |  20 semanas |
+| Custo do Projeto |  R$22.358,00|
 
