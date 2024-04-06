@@ -9,6 +9,12 @@
 
 <br>
 
+|                |             |
+| -------------- | ----------- |
+| Esforço Total | 60 horas |
+| Prazo do Projeto |  4 semanas |
+| Custo do Projeto |  R$4200,00|
+
 ### Esforço Total:
 
 3 casos de uso * 20 horas por PUC = 60 horas de trabalho total para os três casos de uso.
