@@ -23,7 +23,7 @@ Custo total = 60 horas * $70,00/hora = $4200,00.
 
 Resumo:
 <br>
-
+|                |             |
 | -------------- | ----------- |
 | Esforço Total | 60 horas |
 | Prazo do Projeto |  4 semanas |
