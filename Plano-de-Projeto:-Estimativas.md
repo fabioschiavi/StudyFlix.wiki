@@ -9,7 +9,7 @@
 
 <br>
 
-|                |             |
+
 | -------------- | ----------- |
 | UC-01 |
 | Prazo do Projeto |  4 semanas |
