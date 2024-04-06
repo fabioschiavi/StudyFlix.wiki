@@ -11,7 +11,7 @@
 
 |                |             |
 | -------------- | ----------- |
-| Esforço Total | 60 horas |
+| UC-01 |
 | Prazo do Projeto |  4 semanas |
 | Custo do Projeto |  R$4200,00|
 
