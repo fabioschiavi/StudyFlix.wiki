@@ -21,7 +21,7 @@ Custo total = 60 horas * $70,00/hora = $4200,00.
 
 <br>
 
-Resumo:
+### Resumo:
 <br>
 |                |             |
 | -------------- | ----------- |
