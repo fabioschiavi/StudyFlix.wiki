@@ -8,10 +8,17 @@
 </div>
 
 <br>
+<br>
 
-|                |             |
+Tipo de interação: 3 Humano - Professor
+Regras de negocio: 2 R1: Logar
+		     R2: Cadastro de nova conta
+Entidade: 1 Professor
+Tipo de manipulação: 2 Criar usuário
+
+| UC-01          |             |
 | -------------- | ----------- |
-| Esforço Total | 60 horas |
+| Tipo de interação | 60 horas |
 | Prazo do Projeto |  4 semanas |
 | Custo do Projeto |  R$4200,00|
 
