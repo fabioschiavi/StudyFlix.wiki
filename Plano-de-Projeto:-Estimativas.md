@@ -9,15 +9,11 @@
 
 <br>
 
-| ------------- | ------------- |
-| Identificador | UC01 |
-| Atores | Professor |
-| Sumário | O Professor pode, através do sistema, realizar um cadastro para usufruir de suas funções. |
-| Complexidade | Média |
-| Pré-condição | Sistema deve conter página de cadastro específica com campos de identificação. |
-| Pós-condição |  |
-| Ponto de inclusão | Não Há |
-| Ponto de extensão | Não Há |
+|                |             |
+| -------------- | ----------- |
+| Esforço Total | 60 horas |
+| Prazo do Projeto |  4 semanas |
+| Custo do Projeto |  R$4200,00|
 
 ### Esforço Total:
 
