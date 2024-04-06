@@ -37,7 +37,7 @@
 <br>
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/Escopo/Captura%20de%20tela%202024-04-06%20121955.png?raw=true" alt="uc002"/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/Escopo/Captura%20de%20tela%202024-04-06%20125017.png" alt="uc002"/>
 </div>
 
 <br>
