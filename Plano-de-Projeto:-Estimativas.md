@@ -17,7 +17,9 @@
 
 ### Esforço Total:
 
-3 casos de uso * 20 horas por PUC = 60 horas de trabalho total para os três casos de uso.
+Dado que o esforço total é de 19,81 PUCs e cada PUC requer 20 horas de trabalho, o esforço total seria:
+Esforço total = 19,81 PUCs * 20 horas/PUC = 396,2 horas de trabalho total.
+
 
 <br>
 
@@ -25,12 +27,13 @@
 
 <br>
 
-Como a equipe trabalha 2 dias por semana, em uma jornada de 8 horas por dia, isso dá um total de 16 horas por semana.
-O prazo do projeto seria: 60 horas / 16 horas/semana ≈ 3,75 semanas. Vamos arredondar para 4 semanas para facilitar.
-Custo do Projeto:
+Considerando que a equipe trabalha 2 dias por semana, em uma jornada de 8 horas por dia, totalizando 16 horas por semana, o prazo do projeto seria:
+Prazo do Projeto = 396,2 horas / 16 horas/semana ≈ 24,76 semanas. Vamos arredondar para 25 semanas.
+<br>
 
+### Custo do Projeto:
 O custo total do projeto será o número total de horas multiplicado pelo valor da hora de trabalho.
-Custo total = 60 horas * $70,00/hora = $4200,00.
+Custo total = 396,2 horas * $70,00/hora = $27.734,00.
 
 <br>
 
@@ -39,7 +42,7 @@ Custo total = 60 horas * $70,00/hora = $4200,00.
 
 |                |             |
 | -------------- | ----------- |
-| Esforço Total | 60 horas |
-| Prazo do Projeto |  4 semanas |
-| Custo do Projeto |  R$4200,00|
+| Esforço Total | 396,2 horas |
+| Prazo do Projeto |  25 semanas |
+| Custo do Projeto |  R$27.734,00|
 
