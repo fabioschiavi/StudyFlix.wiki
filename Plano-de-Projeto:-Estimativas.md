@@ -1,1 +1,21 @@
-### Esforço Prazo e Custo do Projeto
+##  Esforço Prazo e Custo do Projeto
+<br>
+### Esforço Total:
+
+3 casos de uso * 20 horas por PUC = 60 horas de trabalho total para os três casos de uso.
+<br>
+### Prazo do Projeto:
+<br>
+Como a equipe trabalha 2 dias por semana, em uma jornada de 8 horas por dia, isso dá um total de 16 horas por semana.
+O prazo do projeto seria: 60 horas / 16 horas/semana ≈ 3,75 semanas. Vamos arredondar para 4 semanas para facilitar.
+Custo do Projeto:
+
+O custo total do projeto será o número total de horas multiplicado pelo valor da hora de trabalho.
+Custo total = 60 horas * $70,00/hora = $4200,00.
+<br>
+Resumo:
+**
+Esforço Total: 60 horas
+Prazo do Projeto: 4 semanas
+Custo do Projeto: $4200,00
+**
