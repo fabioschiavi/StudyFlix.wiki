@@ -37,3 +37,24 @@
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Captura%20de%20tela%202024-04-11%20203009.png?raw=true" alt=""/>
 </div>
+
+<br>
+<br>
+
+### Análise de Gaps
+
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Gap1.png?raw=true" alt=""/>
+</div>
+
+<br>
+
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Gap2.png?raw=true" alt=""/>
+</div>
+
+<br>
+
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Gap3.png?raw=true" alt=""/>
+</div>
