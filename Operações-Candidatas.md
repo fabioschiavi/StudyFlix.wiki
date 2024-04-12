@@ -1,4 +1,4 @@
-### Operações candidatas To Be
+## Operações candidatas To Be
 <br>
 
 <div style="allign:center;">
@@ -8,7 +8,7 @@
 <br>
 <br>
 
-### Operações candidatas no Caso de Uso
+## Operações candidatas no Caso de Uso
 
 <br> 
 
@@ -31,7 +31,7 @@
 | 1. Cadastrar Aluno|
 | 2. Validar Cadastro  |
 
-### Serviços candidatos
+## Serviços candidatos
 <br>
 
 <div style="allign:center;">
@@ -42,11 +42,11 @@
 <br>
 
 
-### Serviços candidatos do projeto (Entidade, Tarefa, Utilitários)
+## Serviços candidatos do projeto (Entidade, Tarefa, Utilitários)
 
 <br>
 
-## Tarefa:
+### Tarefa:
 
 <br>
 
@@ -56,7 +56,7 @@
 
 <br>
 
-## Entidades:
+### Entidades:
 
 <br>
 
@@ -66,7 +66,7 @@
 
 <br>
 
-## Utilitário:
+### Utilitário:
 
 <br>
 
@@ -77,7 +77,7 @@
 <br>
 <br>
 
-### Análise de Gaps
+## Análise de Gaps
 
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Gap1.png?raw=true" alt=""/>
