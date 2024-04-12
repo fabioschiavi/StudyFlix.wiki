@@ -47,13 +47,19 @@
 <br>
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Captura%20de%20tela%202024-04-11%20205220.png?raw=true" alt=""/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Captura%20de%20tela%202024-04-11%20214113.png?raw=true" alt=""/>
 </div>
 
 <br>
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Captura%20de%20tela%202024-04-11%20205403.png?raw=true" alt=""/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Captura%20de%20tela%202024-04-11%20214140.png?raw=true" alt=""/>
+</div>
+
+<br>
+
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Captura%20de%20tela%202024-04-11%20214123.png?raw=true" alt=""/>
 </div>
 
 <br>
