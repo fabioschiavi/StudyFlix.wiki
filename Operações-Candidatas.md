@@ -56,7 +56,7 @@
 
 <br>
 
-## Utilitário:
+## Entidades:
 
 <br>
 
@@ -66,7 +66,7 @@
 
 <br>
 
-## Entidades:
+## Utilitário:
 
 <br>
 
