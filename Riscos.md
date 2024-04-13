@@ -29,7 +29,7 @@ Riscos de Tecnologia:
 <br>
 
 Riscos de Pessoas:
-1.	Desinteresse do público-alvo:
-•	Probabilidade: Média
-•	Impacto: Médio
-•	Prioridade: Média
+1.	Desinteresse do público-alvo:  <br>
+•	Probabilidade: Média  <br>
+•	Impacto: Médio  <br>
+•	Prioridade: Média  <br>
