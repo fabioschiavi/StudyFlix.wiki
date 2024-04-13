@@ -51,7 +51,7 @@ Riscos de Tecnologia: 🖥
 <br>
 <br>
 
-Riscos de Projeto:
+**Riscos de Projeto:**
 1.	Atrasos no desenvolvimento:  <br>
 •	Probabilidade: Média  <br>
 •	Impacto: Médio  <br>
@@ -73,7 +73,7 @@ Riscos de Projeto:
 
 <br>
 
-Riscos de Tecnologia:
+**Riscos de Tecnologia:**
 1.	Problemas de escalabilidade:  <br>
 •	Probabilidade: Média  <br>
 •	Impacto: Alto  <br>
