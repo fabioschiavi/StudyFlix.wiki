@@ -25,3 +25,11 @@ Riscos de Tecnologia:
 <br>
 
 ## Análise de Riscos
+
+<br>
+
+Riscos de Pessoas:
+1.	Desinteresse do público-alvo:
+•	Probabilidade: Média
+•	Impacto: Médio
+•	Prioridade: Média
