@@ -71,3 +71,24 @@ Riscos de Projeto:
 •	Impacto: Médio  <br>
 •	Prioridade: Alta  <br>
 
+<br>
+
+Riscos de Tecnologia:
+1.	Problemas de escalabilidade:  <br>
+•	Probabilidade: Média  <br>
+•	Impacto: Alto  <br>
+•	Prioridade: Alta  <br>
+
+<br>
+
+2.	Questões de segurança:  <br>
+•	Probabilidade: Baixa  <br>
+•	Impacto: Catastrófico  <br>
+•	Prioridade: Alta  <br>
+
+<br>
+
+3.	Compatibilidade de plataforma:  <br>
+•	Probabilidade: Média  <br>
+•	Impacto: Médio  <br>
+•	Prioridade: Média  <br>
