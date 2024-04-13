@@ -92,3 +92,12 @@ Riscos de Tecnologia:
 •	Probabilidade: Média  <br>
 •	Impacto: Médio  <br>
 •	Prioridade: Média  <br>
+
+<br>
+
+Com base nessa análise, os riscos prioritários que requerem atenção imediata são:  <br>
+1.	Baixa retenção de usuários  <br>
+2.	Concorrência  <br>
+3.	Problemas de escalabilidade  <br>
+4.	Questões de segurança  <br>
+
