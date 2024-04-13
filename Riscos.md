@@ -101,3 +101,7 @@ Com base nessa análise, os riscos prioritários que requerem atenção imediata
 3.	Problemas de escalabilidade  <br>
 4.	Questões de segurança  <br>
 
+<br>
+<br>
+
+## Ações de mitigação e de contigência
