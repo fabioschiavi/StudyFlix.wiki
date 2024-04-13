@@ -28,7 +28,7 @@ Riscos de Tecnologia: 🖥
 
 <br>
 
-Riscos de Pessoas:
+**Riscos de Pessoas:**
 1.	Desinteresse do público-alvo:  <br>
 •	Probabilidade: Média  <br>
 •	Impacto: Médio  <br>
