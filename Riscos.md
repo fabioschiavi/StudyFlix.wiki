@@ -47,3 +47,27 @@ Riscos de Pessoas:
 •	Probabilidade: Baixa  <br>
 •	Impacto: Alto  <br>
 •	Prioridade: Média  <br>
+
+<br>
+<br>
+
+Riscos de Projeto:
+1.	Atrasos no desenvolvimento:  <br>
+•	Probabilidade: Média  <br>
+•	Impacto: Médio  <br>
+•	Prioridade: Média  <br>
+
+<br>
+
+2.	Orçamento excedido:  <br>
+•	Probabilidade: Média  <br>
+•	Impacto: Médio  <br>
+•	Prioridade: Média  <br>
+
+<br>
+
+3.	Concorrência:  <br>
+•	Probabilidade: Alta  <br>
+•	Impacto: Médio  <br>
+•	Prioridade: Alta  <br>
+
