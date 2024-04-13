@@ -108,43 +108,31 @@ Com base nessa análise, os riscos prioritários que requerem atenção imediata
 
 <br>
 
-1. Baixa retenção de usuários:
-
-Mitigação:
-
-Realizar pesquisas de mercado e análises de feedback dos usuários para entender melhor suas necessidades e preferências.
-Implementar estratégias de engajamento, como programas de recompensa, notificações personalizadas e conteúdo relevante.
-Contingência:
-
-Desenvolver planos de marketing e campanhas promocionais para atrair novos usuários e reengajar os existentes.
-Avaliar continuamente o desempenho do aplicativo e ajustar estratégias com base nos dados de retenção e uso.
-Concorrência:
-
-Mitigação:
-
-Realizar análises de mercado e concorrência para identificar oportunidades e lacunas no mercado.
-Diferenciar o aplicativo através de recursos exclusivos, parcerias estratégicas ou foco em nichos específicos de aprendizagem.
-Contingência:
-
-Estar preparado para ajustar rapidamente as estratégias de marketing e desenvolvimento para responder às ações da concorrência.
-Manter uma equipe ágil e flexível, capaz de iterar rapidamente e lançar novas funcionalidades em resposta às mudanças do mercado.
-Problemas de escalabilidade:
-
-Mitigação:
-
-Projetar uma arquitetura escalável desde o início, utilizando tecnologias e infraestrutura robustas que possam lidar com aumentos repentinos no tráfego.
-Realizar testes de carga e desempenho regulares para identificar gargalos e pontos fracos no sistema.
-Contingência:
-
-Estabelecer procedimentos de emergência para reduzir a carga no sistema em caso de picos de tráfego inesperados, como a redução temporária de recursos não essenciais.
-Ter planos de contingência para aumentar rapidamente a capacidade do servidor ou migrar para uma infraestrutura mais poderosa, se necessário.
-Questões de segurança:
-
-Mitigação:
-
-Implementar práticas de desenvolvimento seguro, como testes de segurança regulares, criptografia de dados sensíveis e autenticação robusta de usuários.
-Educar os usuários sobre boas práticas de segurança, como o uso de senhas fortes e a proteção contra phishing.
-Contingência:
-
-Ter um plano de resposta a incidentes de segurança, incluindo procedimentos para investigar e mitigar violações de dados.
-Manter-se atualizado com as últimas ameaças de segurança e vulnerabilidades, e aplicar patches e atualizações de segurança regularmente.
+1.	Baixa retenção de usuários:  <br>
+Mitigação:  <br>
+•	Realizar pesquisas de mercado e análises de feedback dos usuários para entender melhor suas necessidades e preferências.  <br>
+•	Implementar estratégias de engajamento, como programas de recompensa, notificações personalizadas e conteúdo relevante.  <br>
+Contingência:  <br>
+•	Desenvolver planos de marketing e campanhas promocionais para atrair novos usuários e reengajar os existentes.  <br>
+•	Avaliar continuamente o desempenho do aplicativo e ajustar estratégias com base nos dados de retenção e uso.  <br>
+2.	Concorrência:  <br>
+Mitigação:  <br>
+•	Realizar análises de mercado e concorrência para identificar oportunidades e lacunas no mercado.  <br>
+•	Diferenciar o aplicativo através de recursos exclusivos, parcerias estratégicas ou foco em nichos específicos de aprendizagem.  <br>
+Contingência:  <br>
+•	Estar preparado para ajustar rapidamente as estratégias de marketing e desenvolvimento para responder às ações da concorrência.  <br>
+•	Manter uma equipe ágil e flexível, capaz de iterar rapidamente e lançar novas funcionalidades em resposta às mudanças do mercado.  <br>
+3.	Problemas de escalabilidade:  <br>
+Mitigação:  <br>
+•	Projetar uma arquitetura escalável desde o início, utilizando tecnologias e infraestrutura robustas que possam lidar com aumentos repentinos no tráfego.  <br>
+•	Realizar testes de carga e desempenho regulares para identificar gargalos e pontos fracos no sistema.  <br>
+Contingência:  <br>
+•	Estabelecer procedimentos de emergência para reduzir a carga no sistema em caso de picos de tráfego inesperados, como a redução temporária de recursos não essenciais.  <br>
+•	Ter planos de contingência para aumentar rapidamente a capacidade do servidor ou migrar para uma infraestrutura mais poderosa, se necessário.  <br>
+4.	Questões de segurança:  <br>
+Mitigação:  <br>
+•	Implementar práticas de desenvolvimento seguro, como testes de segurança regulares, criptografia de dados sensíveis e autenticação robusta de usuários.  <br>
+•	Educar os usuários sobre boas práticas de segurança, como o uso de senhas fortes e a proteção contra phishing.  <br>
+Contingência:  <br>
+•	Ter um plano de resposta a incidentes de segurança, incluindo procedimentos para investigar e mitigar violações de dados.  <br>
+•	Manter-se atualizado com as últimas ameaças de segurança e vulnerabilidades, e aplicar patches e atualizações de segurança regularmente.  <br>
