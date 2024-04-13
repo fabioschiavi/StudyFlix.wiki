@@ -33,3 +33,17 @@ Riscos de Pessoas:
 •	Probabilidade: Média  <br>
 •	Impacto: Médio  <br>
 •	Prioridade: Média  <br>
+
+<br>
+
+2.	Baixa retenção de usuários:  <br>
+•	Probabilidade: Alta  <br>
+•	Impacto: Médio  <br>
+•	Prioridade: Alta  <br>
+
+<br>
+
+3.	Qualidade do conteúdo gerado pelos usuários:  <br>
+•	Probabilidade: Baixa  <br>
+•	Impacto: Alto  <br>
+•	Prioridade: Média  <br>
