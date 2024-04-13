@@ -21,3 +21,7 @@ Riscos de Tecnologia:
 2.	Questões de segurança: Vulnerabilidades de segurança podem expor dados sensíveis dos usuários ou permitir acesso não autorizado ao sistema, prejudicando a confiança dos usuários e podendo resultar em danos à reputação da empresa.
 3.	Compatibilidade de plataforma: Diferenças de compatibilidade entre dispositivos e sistemas operacionais podem afetar a experiência do usuário e exigir recursos adicionais de desenvolvimento para garantir que o aplicativo funcione corretamente em todas as plataformas suportadas.
 
+<br>
+<br>
+
+## Análise de Riscos
