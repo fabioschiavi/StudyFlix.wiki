@@ -83,7 +83,7 @@ Riscos de Tecnologia:
 
 2.	Questões de segurança:  <br>
 •	Probabilidade: Baixa  <br>
-•	Impacto: Catastrófico  <br>
+•	Impacto: Alto <br>
 •	Prioridade: Alta  <br>
 
 <br>
