@@ -146,3 +146,23 @@ Mitigação:  <br>
 Contingência:  <br>
 •	Ter um plano de resposta a incidentes de segurança, incluindo procedimentos para investigar e mitigar violações de dados.  <br>
 •	Manter-se atualizado com as últimas ameaças de segurança e vulnerabilidades, e aplicar patches e atualizações de segurança regularmente.  <br>
+
+
+<br>
+<br>
+
+## Monitoramento de Riscos:
+
+<br>
+
+| ID | Descrição                                | Probabilidade | Impacto | Plano de Ação                                                                                                                |
+|----|------------------------------------------|---------------|---------|------------------------------------------------------------------------------------------------------------------------------|
+| 1  | Desinteresse do público-alvo             | Média         | Médio   | * Diversificar formatos de conteúdo (vídeos, artigos, podcasts). * Oferecer conteúdo personalizado com base nos interesses dos usuários. * Criar campanhas de marketing direcionadas para o público-alvo. |
+| 2  | Baixa retenção de usuários               | Alta          | Médio   | * Implementar gamificação e recompensas para incentivar o engajamento. * Oferecer desafios e atividades interativas. * Criar um senso de comunidade entre os usuários. |
+| 3  | Qualidade do conteúdo gerado pelos usuários | Baixa         | Alto    | * Implementar um sistema de moderação de conteúdo rigoroso. * Oferecer recursos de criação de conteúdo de fácil utilização. * Educar os usuários sobre boas práticas de criação de conteúdo. |
+| 4  | Atrasos no desenvolvimento               | Média         | Médio   | * Adotar metodologias ágeis de desenvolvimento. * Estabelecer marcos e indicadores-chave de desempenho (KPIs) claros. * Manter uma comunicação aberta e transparente com os stakeholders. |
+| 5  | Orçamento excedido                       | Média         | Médio   | * Realizar um planejamento financeiro detalhado. * Monitorar os custos de perto e tomar medidas corretivas quando necessário. * Explorar opções de financiamento adicionais. |
+| 6  | Concorrência                             | Alta          | Médio   | * Analisar os concorrentes e identificar seus pontos fortes e fracos. * Diferenciar o StudyFlix com recursos exclusivos e valor agregado. * Implementar estratégias de marketing eficazes para destacar o StudyFlix da concorrência. |
+| 7  | Problemas de escalabilidade              | Média         | Alto    | * Arquitetar o sistema para escalabilidade horizontal. * Implementar mecanismos de cache e otimização de desempenho. * Monitorar o desempenho do sistema e realizar ajustes conforme necessário. |
+| 8  | Questões de segurança                    | Baixa         | Alto    | * Implementar medidas de segurança robustas, como criptografia de dados e autenticação de usuários. * Realizar testes de segurança regulares. * Manter o software do aplicativo atualizado. |
+| 9  | Compatibilidade de plataforma            | Média         | Médio   | * Desenvolver o aplicativo para várias plataformas móveis e sistemas operacionais. * Testar o aplicativo em uma ampla variedade de dispositivos. * Oferecer suporte para os dispositivos mais populares. |
