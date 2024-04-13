@@ -115,6 +115,9 @@ Mitigação:  <br>
 Contingência:  <br>
 •	Desenvolver planos de marketing e campanhas promocionais para atrair novos usuários e reengajar os existentes.  <br>
 •	Avaliar continuamente o desempenho do aplicativo e ajustar estratégias com base nos dados de retenção e uso.  <br>
+
+<br>
+
 2.	Concorrência:  <br>
 Mitigação:  <br>
 •	Realizar análises de mercado e concorrência para identificar oportunidades e lacunas no mercado.  <br>
@@ -122,6 +125,9 @@ Mitigação:  <br>
 Contingência:  <br>
 •	Estar preparado para ajustar rapidamente as estratégias de marketing e desenvolvimento para responder às ações da concorrência.  <br>
 •	Manter uma equipe ágil e flexível, capaz de iterar rapidamente e lançar novas funcionalidades em resposta às mudanças do mercado.  <br>
+
+<br>
+
 3.	Problemas de escalabilidade:  <br>
 Mitigação:  <br>
 •	Projetar uma arquitetura escalável desde o início, utilizando tecnologias e infraestrutura robustas que possam lidar com aumentos repentinos no tráfego.  <br>
@@ -129,6 +135,10 @@ Mitigação:  <br>
 Contingência:  <br>
 •	Estabelecer procedimentos de emergência para reduzir a carga no sistema em caso de picos de tráfego inesperados, como a redução temporária de recursos não essenciais.  <br>
 •	Ter planos de contingência para aumentar rapidamente a capacidade do servidor ou migrar para uma infraestrutura mais poderosa, se necessário.  <br>
+
+<br>
+
+
 4.	Questões de segurança:  <br>
 Mitigação:  <br>
 •	Implementar práticas de desenvolvimento seguro, como testes de segurança regulares, criptografia de dados sensíveis e autenticação robusta de usuários.  <br>
