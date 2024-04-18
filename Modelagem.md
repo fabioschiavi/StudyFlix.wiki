@@ -211,4 +211,25 @@
 
 <br>
 
+**UC04 - Assistir Vídeo**
+| | Caso de Uso |
+| ------------- | ------------- |
+| Identificador | UC04 |
+| Atores | Aluno |
+| Sumário | O Aluno pode, através do sistema, Assistir vídeo na plataforma. |
+| Complexidade | Média |
+| Pré-condição | Sistema deve conter vídeos publicados |
+| Pós-condição |  |
+| Ponto de inclusão | Não Há |
+| Ponto de extensão | Não Há |
+
+| ATOR | SISTEMA |
+| -------------- | ----------- |
+| 1 - Ator clica no feed | 2 - Sistema apresenta vídeo mais recente |
+| 3 - Ator assiste vídeo| 4 - Sistema analisa que o vídeo foi assistido completamente|
+|  | 5 - Sistema contabiliza pontos do ator. |
+
+
+<br>
+
 
