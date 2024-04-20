@@ -1,1 +1,7 @@
 ## Cronograma Orçamento
+
+<br>
+
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/CronogramaOr%C3%A7amento.png?raw=true" alt=""/>
+</div>
