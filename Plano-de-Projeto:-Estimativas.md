@@ -55,7 +55,7 @@ Esforço total = 15,97 PUCs * 20 horas/PUC = 319,4 horas de trabalho total.
 <br>
 
 Considerando que a equipe trabalha 2 dias por semana, em uma jornada de 8 horas por dia, totalizando 16 horas por semana, o prazo do projeto seria:
-Prazo do Projeto = 319,4 horas / 16 horas/semana ≈ 19,9 semanas. Vamos arredondar para 20 semanas.
+Prazo do Projeto = 319,4 horas / (3 * 8) horas/semana ≈ 13,3 semanas. Vamos arredondar para 14 semanas.
 <br>
 
 ### Custo do Projeto:
@@ -70,6 +70,6 @@ Custo total = 319,4 horas * $70,00/hora = $22.358,00.
 |                |             |
 | -------------- | ----------- |
 | Esforço Total | 319,4 horas |
-| Prazo do Projeto |  20 semanas |
+| Prazo do Projeto |  14 dias |
 | Custo do Projeto |  R$22.358,00|
 
