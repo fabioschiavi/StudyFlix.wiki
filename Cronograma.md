@@ -7,6 +7,9 @@
 </div>
 
 <br>
+## Quadro Kanban Sprint 1
+<br>
+
 
 <div style="allign:center;">
 <img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/KANBAN.png?raw=true" alt=""/>
