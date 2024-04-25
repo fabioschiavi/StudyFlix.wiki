@@ -51,7 +51,7 @@
 <br>
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Captura%20de%20tela%202024-04-11%20214113.png?raw=true" alt=""/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Op_Tarefa.png?raw=true" alt=""/>
 </div>
 
 <br>
