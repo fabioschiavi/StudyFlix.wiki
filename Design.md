@@ -34,6 +34,30 @@
 
 <br>
 
+### Autenticação de Cadastro
+
+<br>
+
+| DESCRIÇÃO | TIPO DE DADO|
+| -------------- | ----------- |
+| Nome | String |
+| E-mail | String |
+| Senha | String |
+
+<br>
+
+### Interfaces dos Serviços
+
+<br>
+
+| Serviço            | Entrada                                 | Saída                           |
+|--------------------|-----------------------------------------|---------------------------------|
+| Serviço de Login   | Tabela: autenticação e segurança       | Sucesso! (String)              |
+| Serviço de Cadastro| Tabela: autenticação de cadastro        | Sucesso usuário cadastrado! (String) |
+| Serviço de Validação de Vídeo | Tabela: Upload de Vídeos Educacionais | Sucesso vídeo postado! (String) |
+
+<br>
+
 ### Políticas e SLA's das Operações dos Serviços
 
 | Serviço                   | Políticas                                                                                      | SLAs                                     |
