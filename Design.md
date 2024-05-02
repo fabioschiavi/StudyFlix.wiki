@@ -78,5 +78,5 @@
 <br>
 
 <div style="allign:center;">
-<img src="?raw=true" alt="uc002"/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/DiagramaTeste2.png?raw=true" alt="uc002"/>
 </div>
