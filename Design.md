@@ -19,7 +19,7 @@
 
 | DESCRIÇÃO | TIPO DE DADO|
 | -------------- | ----------- |
-| Esquema de mensagem para registrar a pontuação do usuário. | Float |
+| Pontuação | Float |
 
 <br>
 
@@ -29,4 +29,5 @@
 
 | DESCRIÇÃO | TIPO DE DADO|
 | -------------- | ----------- |
-| Esquemas de mensagem para autenticação de usuários. | String |
+| E-mail | String |
+| Senha | String |
