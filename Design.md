@@ -31,3 +31,6 @@
 | -------------- | ----------- |
 | E-mail | String |
 | Senha | String |
+
+
+### Políticas e SLA's das Operações dos Serviços
