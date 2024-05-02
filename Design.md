@@ -36,6 +36,15 @@
 
 ### Políticas e SLA's das Operações dos Serviços
 
+| Serviço                   | Políticas                                                                                      | SLAs                                     |
+|---------------------------|-----------------------------------------------------------------------------------------------|------------------------------------------|
+| Obter dados do vídeo      | - Acesso restrito a usuários autorizados.<br>- Recuperação eficiente dos dados.<br>          | Tempo médio de resposta: 100 ms.<br>Disponibilidade: 99,9%  |
+| Atualizar dados do vídeo | - Restrito a usuários com permissões adequadas.<br>- Registro de todas as atualizações.       | Tempo médio de processamento: 200 ms.<br>Disponibilidade: 99,9% |
+| Inserir vídeo             | - Validação de conformidade com padrões de conteúdo.<br>- Armazenamento seguro e escalável.   | Tempo máximo de processamento: 500 ms.<br>Disponibilidade: 99,5% |
+| Obter aluno pelo e-mail  | - Autenticação e autorização obrigatórias.<br>- Tratamento confidencial dos dados.            | Tempo médio de resposta: 150 ms.<br>Disponibilidade: 99,9%  |
+| Atualizar aluno           | - Restrito ao próprio aluno ou a administradores autorizados.<br>- Registro de todas as atualizações. | Tempo médio de processamento: 200 ms.<br>Disponibilidade: 99,9% |
+| Obter professor pelo e-mail | - Autenticação e autorização obrigatórias.<br>- Tratamento confidencial dos dados.           | Tempo médio de resposta: 150 ms.<br>Disponibilidade: 99,9%  |
+| Atualizar Vídeo           | - Restrito a usuários autorizados.<br>- Registro de todas as atualizações.                   | Tempo médio de processamento: 200 ms.<br>Disponibilidade: 99,9% |
 
 
 <br>
