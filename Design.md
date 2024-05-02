@@ -6,7 +6,7 @@
 
 | DESCRIÇÃO | TIPO DE DADO|
 | -------------- | ----------- |
-| Esquema de mensagem para transmitir metadados do vídeo (título, descrição, tags, etc.). | String |
+| Esquema de mensagem para transmitir dados do vídeo (título, descrição, tags, etc.). | String |
 | Esquema para enviar o próprio vídeo, possivelmente codificado em um formato específico. | MP4, MOV|
 
 <br>
