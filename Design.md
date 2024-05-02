@@ -32,5 +32,16 @@
 | E-mail | String |
 | Senha | String |
 
+<br>
 
 ### Políticas e SLA's das Operações dos Serviços
+
+
+
+<br>
+
+### Diagrama UML
+
+<br>
+
+
