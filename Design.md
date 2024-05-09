@@ -50,11 +50,9 @@
 
 <br>
 
-| Serviço            | Entrada                                 | Saída                           |
-|--------------------|-----------------------------------------|---------------------------------|
-| Serviço de Login   | Tabela: autenticação e segurança       | Sucesso! (String)              |
-| Serviço de Cadastro| Tabela: autenticação de cadastro        | Sucesso usuário cadastrado! (String) |
-| Serviço de Validação de Vídeo | Tabela: Upload de Vídeos Educacionais | Sucesso vídeo postado! (String) |
+<div style="allign:center;">
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/InterfaceServicos.png?raw=true" alt="uc002"/>
+</div>
 
 <br>
 
