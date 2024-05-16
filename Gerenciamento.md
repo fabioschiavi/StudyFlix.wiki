@@ -19,7 +19,7 @@
 - **Métrica:** Percentual de vídeos assistidos pelos alunos em relação ao total de vídeos disponibilizados na plataforma.
 - **Tipo de Alerta:** Alerta de Engajamento.
 - **Incidência Possível:** Se a taxa de visualização dos vídeos pelos alunos diminuir além de um certo limite, por exemplo, menos de 50% dos vídeos sendo assistidos, pode indicar problemas de interesse ou usabilidade. Isso poderia ser causado por falta de relevância do conteúdo, dificuldades de acesso à plataforma, ou problemas de compatibilidade com dispositivos dos alunos. Uma possível incidência seria uma queda no engajamento dos alunos com o material educacional, afetando a eficácia geral do serviço de vídeos educacionais.
-- **Ações corretivas:** Avalie e atualize o conteúdo dos vídeos, melhore a usabilidade da plataforma, ofereça suporte técnico aos alunos, crie incentivos ao engajamento, mantenha uma comunicação aberta com os alunos e monitore de perto os indicadores de engajamento e faça ajustes conforme necessário.
+- **Ações corretivas:** Primeira parte: Avalie e atualize o conteúdo dos vídeos. Segunda parte: melhore a usabilidade da plataforma. Terceira parte: ofereça suporte técnico aos alunos. Quarta parte: crie incentivos ao engajamento. Quinta parte: mantenha uma comunicação aberta com os alunos e monitore de perto os indicadores de engajamento Sexta parte: faça ajustes conforme necessário.
 
 <br>
 
