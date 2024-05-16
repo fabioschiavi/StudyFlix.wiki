@@ -23,5 +23,10 @@
 
 <br>
 
+### Métrica de negócio
 
+- **Alunos:** Reforço na aprendizagem
+- **Alunos:** Ganho de giftcards
+- **Governo:** Crescimento na alfabetização
+- **Professores:** Mais visibilidades
 
