@@ -1,1 +1,19 @@
-a
+## Métricas e Alertas para o Serviço "Validar Vídeo (MEC)"
+
+### Métrica 1: Taxa de Sucesso na Validação do Vídeo
+
+- **Métrica:** Percentual de vídeos validados com sucesso em relação ao total de vídeos processados.
+- **Tipo de Alerta:** Alerta de Desempenho.
+- **Incidência Possível:** Se a taxa de sucesso na validação cair abaixo de um determinado limiar, por exemplo, 90%, pode indicar problemas no processo de validação. Isso poderia ser causado por bugs no código de validação, falhas na integração com ferramentas externas de verificação de qualidade de vídeo, ou problemas de infraestrutura. Uma possível incidência seria a interrupção temporária do serviço de validação devido a falhas no sistema, resultando na impossibilidade de disponibilizar novos vídeos para os alunos.
+
+### Métrica 2: Tempo Médio de Processamento de Vídeo
+
+- **Métrica:** Tempo médio, em minutos, que cada vídeo leva para ser totalmente processado, desde a obtenção até a inserção na plataforma.
+- **Tipo de Alerta:** Alerta de Latência.
+- **Incidência Possível:** Se o tempo médio de processamento dos vídeos aumentar significativamente além de um limite definido, por exemplo, mais de 30 minutos, pode indicar problemas de desempenho. Isso poderia ser causado por sobrecarga de servidores, ineficiências no código de processamento de vídeo ou problemas de rede. Uma possível incidência seria atrasos na disponibilização de novos vídeos para os alunos, afetando o cronograma de entrega de conteúdo educacional.
+
+### Métrica 3: Taxa de Visualização de Vídeos pelos Alunos
+
+- **Métrica:** Percentual de vídeos assistidos pelos alunos em relação ao total de vídeos disponibilizados na plataforma.
+- **Tipo de Alerta:** Alerta de Engajamento.
+- **Incidência Possível:** Se a taxa de visualização dos vídeos pelos alunos diminuir além de um certo limite, por exemplo, menos de 50% dos vídeos sendo assistidos, pode indicar problemas de interesse ou usabilidade. Isso poderia ser causado por falta de relevância do conteúdo, dificuldades de acesso à plataforma, ou problemas de compatibilidade com dispositivos dos alunos. Uma possível incidência seria uma queda no engajamento dos alunos com o material educacional, afetando a eficácia geral do serviço de vídeos educacionais.
