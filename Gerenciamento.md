@@ -4,7 +4,7 @@
 
 - **Métrica:** Percentual de vídeos validados com sucesso em relação ao total de vídeos processados.
 - **Tipo de Alerta:** Alerta de Desempenho.
-- **Incidência Possível:** Se a taxa de sucesso na validação cair abaixo de um determinado limiar, por exemplo, 90%, pode indicar problemas no processo de validação. Isso poderia ser causado por bugs no código de validação, falhas na integração com ferramentas externas de verificação de qualidade de vídeo, ou problemas de infraestrutura. Uma possível incidência seria a interrupção temporária do serviço de validação devido a falhas no sistema, resultando na impossibilidade de disponibilizar novos vídeos para os alunos.
+- **Incidência Possível:** Se a taxa de sucesso na validação cair abaixo de uma determinada taxa, por exemplo, 90%, pode indicar problemas no processo de validação do vídeo. Isso poderia ser causado por bugs no código de validação, falhas externas de verificação de qualidade de vídeo, ou problemas de infraestrutura. Uma possível incidência seria a interrupção temporária do serviço de validação devido a falhas no sistema, resultando na impossibilidade de disponibilizar novos vídeos para os alunos, porém ainda havendo vídeos já aprovados para os alunos no feed.
 
 ### Métrica 2: Tempo Médio de Processamento de Vídeo ⏳
 
