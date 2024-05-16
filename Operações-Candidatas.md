@@ -80,17 +80,17 @@
 ## Análise de Gaps
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Gap1.png?raw=true" alt=""/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Analis.GAPS1.png?raw=true" alt=""/>
 </div>
 
 <br>
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Gap2.png?raw=true" alt=""/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Analis.GAPS2.png?raw=true" alt=""/>
 </div>
 
 <br>
 
 <div style="allign:center;">
-<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Gap3.png?raw=true" alt=""/>
+<img src="https://github.com/fabioschiavi/StudyFlix/blob/main/ICS/Analis.GAPS3.png?raw=true" alt=""/>
 </div>
